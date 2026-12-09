@@ -7,11 +7,10 @@
 * Press **++del++** key continuously to enter into BIOS menu before you see the LattePanda logo on the splash screen. 
 
     ![](../../assets/images/lp_boot_logo.webp)
-    
-
 
 ## Adjusting TDP to Balance Performance and Power Consumption
-The LattePanda Mu is a versatile single-board computer that allows users to adjust the Thermal Design Power (TDP) settings to balance performance with power consumption and thermal output. 
+
+The LattePanda Mu is a versatile x86 compute module that allows users to adjust the Thermal Design Power (TDP) settings to balance performance with power consumption and thermal output. 
 
 By reducing the TDP, you can lower the energy usage and heat generation. Here's how you can set the TDP to as low as 6W via the BIOS settings.
 
@@ -53,14 +52,9 @@ By following these steps, you can effectively adjust the TDP on your LattePanda 
 
 ## Update BIOS Firmware
 
-To enable your Lattepanda Mu to support different functionalities, such as various PCIe and USB lanes, it is necessary to flash the appropriate BIOS firmware.
+To enable your LattePanda Mu to support different functionalities, such as various PCIe and USB lane configurations, it is necessary to flash the appropriate BIOS firmware.
 
-In this section, we will demonstrate the specific steps for using FPTW64 to fully update the BIOS firmware in the Windows OS. 
-
-For steps in the Linux OS, please refer to the readme_linux document in the toolkit.
-
-
-### Steps
+You can update the BIOS firmware in Windows or in a UEFI environment.
 
 !!! Warning "Correct BIOS Firmware"
 
@@ -68,29 +62,71 @@ For steps in the Linux OS, please refer to the readme_linux document in the tool
 
 * Download [**the BIOS file of LattePanda Mu**](https://github.com/LattePandaTeam/LattePanda-Mu/tree/main/Softwares/BIOS).
 
+### In Windows
+
+This method uses FPTW64 to fully update the BIOS firmware in Windows.
+
 * Download [**LattePanda Mu BIOS Flashing Toolkit**](../../assets/drivers/mu_edition/LattePanda Mu BIOS Flashing Toolkit.zip).
 
-* Unzip the `LattePanda Mu BIOS Flashing Toolkit` in the Windows OS, then copy the BIOS firmware(.bin file) into this folder.
+* Unzip the `LattePanda Mu BIOS Flashing Toolkit` in Windows, then copy the BIOS firmware (.bin file) into this folder.
 
-   **The whole files should be as shown below.**
+    **The whole files should be as shown below.**
 
-  ![](../../assets/images/mu_edition/mubiosfile.png){width="600" }
+    ![](../../assets/images/mu_edition/mubiosfile.png){width="600" }
 
-* Run the `UPDATE` as a administrator. Then Type `YES` to start the update.
+* Run `UPDATE` as an administrator, then type `YES` to start the update.
 
-   ![](../../assets/images/mu_edition/readytoupdatebios.png){width="600" }
+    ![](../../assets/images/mu_edition/readytoupdatebios.png){width="600" }
 
-* Updating the BIOS firmware. This process will take approximately 2 to 3 minutes, please be patient.
+* The BIOS firmware update will begin. This process will take approximately 2 to 3 minutes, please be patient.
 
-   ![](../../assets/images/mu_edition/updatingbios.png){width="600" }
+    ![](../../assets/images/mu_edition/updatingbios.png){width="600" }
 
 * After the update is complete, please shut down the LattePanda, and unplug the power. Wait for 30 seconds, then plug it back in and power on the LattePanda board.
 
-   ![](../../assets/images/mu_edition/biosupdatecomplete.png){width="600" }
+    ![](../../assets/images/mu_edition/biosupdatecomplete.png){width="600" }
 
+### In UEFI
 
-If you encounter any further issues, feel free to reach out to the [**LattePanda tech support team**](mailto:techsupport@lattepanda.com) for assistance.
+This method does not depend on an installed operating system or OS-specific flashing tools. It works directly from the UEFI Shell, making it useful when Windows is unavailable or the operating system cannot boot.
 
+!!! note
+
+    Before updating, it is recommended to disconnect any storage devices, such as SSDs, TF cards, or other external storage media. This allows the BIOS to accurately identify the drive containing the BIOS firmware during the update process.
+
+* Format your USB drive to **FAT32** format.
+
+* Extract the BIOS files and copy them to the root directory of the USB flash drive.
+
+    The files on the USB drive should be as shown below.
+
+    ![](../../assets/images/mu_edition/bios_file_in_usb_drive.png){width="600" }
+
+* Insert the USB drive into a USB port on the carrier board, then power on the LattePanda Mu. If you prepared the USB drive on the LattePanda Mu, restart the board.
+
+* Press **++del++** key continuously to enter the BIOS Setup menu.
+
+* **Path: BIOS Setup --> Save & Exit --> Boot Override**. In the Boot Override menu, select the UEFI device.
+
+    ![](../../assets/images/mu_edition/bios_boot_override_menu.webp){width="600" }
+
+* Press **++enter++** to enter the UEFI Shell. Then <span style="color: red ">**do not press any key**</span> and let the countdown finish.
+
+    ![](../../assets/images/mu_edition/efi_shell_menu.webp){width="600" }
+
+* After the countdown, the BIOS firmware update will start automatically.
+
+    ![](../../assets/images/mu_edition/bios_reflash_started.webp){width="600" }
+
+* After about 2 minutes, the green message **`FPT Operation Successful`** will appear on the screen, indicating that the BIOS firmware update is complete.
+
+    ![](../../assets/images/mu_edition/bios_reflash_finished.webp){width="600" }
+
+* Gently press the power button to turn off the LattePanda Mu. Unplug the USB drive and disconnect the power supply. Wait for about 30 seconds, then reconnect the power supply and briefly press the power button to turn on the board. The BIOS update is now complete.
+
+!!! note
+
+    - If you are unable to access the UEFI Shell page, please double-check the formatting settings of your USB drive and ensure that the BIOS files are placed in the root directory.
 
 
 [**:simple-discord: Join our Discord**](https://discord.gg/k6YPYQgmHt){ .md-button .md-button--primary }
