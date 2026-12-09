@@ -24,3 +24,25 @@
     text-align: right;
 }
 
+@media screen and (min-width: 76.25em) {
+  .md-nav--primary .md-nav__link[for="__nav_1_6"] {
+    color: var(--md-default-fg-color--light);
+    font-weight: 700;
+    pointer-events: none;
+  }
+
+  .md-nav--primary .md-nav__link[for="__nav_1_6"] .md-nav__icon {
+    display: none;
+  }
+
+  .md-nav--primary .md-nav__toggle ~ .md-nav[aria-labelledby="__nav_1_6_label"] {
+    grid-template-rows: minmax(.4rem, 1fr);
+    opacity: 1;
+    visibility: visible;
+  }
+
+  .md-nav--primary .md-nav[aria-labelledby="__nav_1_6_label"] > .md-nav__list {
+    padding-left: 0;
+  }
+}
+

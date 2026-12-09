@@ -192,26 +192,6 @@ nav:
       - Download Resources: content/iota_edition/download_resources.md
       - FAQ: content/iota_edition/faq.md
       - Product Catalog: content/iota_edition/product_catalog.md
-    - LattePanda Alpha:
-      - Get Started: content/alpha_edition/get_started.md
-      - Powering: content/alpha_edition/powering.md
-      - Displays and Touch: content/alpha_edition/touch_and_display.md
-      - 4x OS Support: content/alpha_edition/os.md
-      - Drivers: content/alpha_edition/drivers_and_software.md
-      - Tools Recommended: content/alpha_edition/ide.md
-      - Hardware Inteface Introduction: content/alpha_edition/io_playability.md
-      - Mutiple Internet Connections: content/alpha_edition/connectivity.md
-      - Physical Programming /w Python: content/alpha_edition/python_arduino_bridge.md
-      - Read Sensor Data /w Python: content/alpha_edition/python_read_sensor.md
-      - FAQ: content/alpha_edition/faq.md
-      - Streaming Cable:
-        - Get Started: content/streaming_cable/get_started.md
-        - Setup Server Computer - Win: content/streaming_cable/set_up_windows_host.md
-        - Setup Client Computer RDP - Win: content/streaming_cable/set_up_win_rdp_client.md
-        - Setup Client Computer RDP - Mac: content/streaming_cable/set_up_mac_rdp_client.md
-        - Setup Client Computer RDP - Ubu: content/streaming_cable/set_up_ubu_rdp_client.md
-        - NoMachine - Config Client Computer: content/streaming_cable/set_up_nomachine_client.md
-        - FAQ: content/streaming_cable/faq.md
     - LattePanda 3 Delta:
       - Tech Specs: content/3rd_delta_edition/specification.md
       - Initial Setup: content/3rd_delta_edition/get_started.md
@@ -290,36 +270,57 @@ nav:
       - Auto Power-On: content/sigma2_edition/auto_power_on.md
       - Download Resources: content/sigma2_edition/download_resources.md
       - FAQ: content/sigma2_edition/faq.md
-    - LattePanda Delta(Discontinued):
-      - Get Started: content/delta_edition/get_started.md
-      - Powering: content/delta_edition/powering.md
-      - Displays and Touch: content/delta_edition/touch_and_display.md
-      - 2x OS Support: content/delta_edition/os.md
-      - Drivers: content/delta_edition/drivers_and_software.md
-      - Tools Recommended: content/delta_edition/ide.md
-      - Hardware Inteface Introduction: content/delta_edition/io_playability.md
-      - Mutiple Internet Connections: content/delta_edition/connectivity.md
-      - Physical Programming /w Python: content/delta_edition/python_arduino_bridge.md
-      - Read Sensor Data /w Python: content/delta_edition/python_read_sensor.md
-      - FAQ: content/delta_edition/faq.md
-    - LattePanda V1(Discontinued):
-      - Power on Device: content/1st_edition/power_on.md
-      - Building Connectivity: content/1st_edition/wifi.md
-      - Optional Peripherals: content/1st_edition/peripheral.md
-      - Connect Touch Display: content/1st_edition/display.md
-      - Multiple OS Support: content/1st_edition/os.md
-      - Tools: content/1st_edition/tools.md
-      - Hardware Introduction: content/1st_edition/hardware_introduction.md
-      - Physical Programming: content/1st_edition/vs_programming.md
-      - Programming Reference: content/1st_edition/io_programming_reference.md
-      - Read Sensor Data via WebClient: content/1st_edition/webclient_demo.md
-      - Projects:
-        - 3D Printer Server: content/1st_edition/3d_printer_server.md
-        - Face Recognition: content/1st_edition/face_recog.md
-        - Setup Azure IoT Hub: content/1st_edition/setup_azure_iot_hub.md
-        - IoT Edge Data to Azure: content/1st_edition/data_to_cloud.md
-        - Node-RED: content/1st_edition/nodered.md
-      - Troubleshooting: content/1st_edition/troubleshooting.md
+    - Discontinued Products:
+      - LattePanda Delta:
+        - Get Started: content/delta_edition/get_started.md
+        - Powering: content/delta_edition/powering.md
+        - Displays and Touch: content/delta_edition/touch_and_display.md
+        - 2x OS Support: content/delta_edition/os.md
+        - Drivers: content/delta_edition/drivers_and_software.md
+        - Tools Recommended: content/delta_edition/ide.md
+        - Hardware Inteface Introduction: content/delta_edition/io_playability.md
+        - Mutiple Internet Connections: content/delta_edition/connectivity.md
+        - Physical Programming /w Python: content/delta_edition/python_arduino_bridge.md
+        - Read Sensor Data /w Python: content/delta_edition/python_read_sensor.md
+        - FAQ: content/delta_edition/faq.md
+      - LattePanda V1:
+        - Power on Device: content/1st_edition/power_on.md
+        - Building Connectivity: content/1st_edition/wifi.md
+        - Optional Peripherals: content/1st_edition/peripheral.md
+        - Connect Touch Display: content/1st_edition/display.md
+        - Multiple OS Support: content/1st_edition/os.md
+        - Tools: content/1st_edition/tools.md
+        - Hardware Introduction: content/1st_edition/hardware_introduction.md
+        - Physical Programming: content/1st_edition/vs_programming.md
+        - Programming Reference: content/1st_edition/io_programming_reference.md
+        - Read Sensor Data via WebClient: content/1st_edition/webclient_demo.md
+        - Projects:
+          - 3D Printer Server: content/1st_edition/3d_printer_server.md
+          - Face Recognition: content/1st_edition/face_recog.md
+          - Setup Azure IoT Hub: content/1st_edition/setup_azure_iot_hub.md
+          - IoT Edge Data to Azure: content/1st_edition/data_to_cloud.md
+          - Node-RED: content/1st_edition/nodered.md
+        - Troubleshooting: content/1st_edition/troubleshooting.md
+      - LattePanda Alpha:
+        - Get Started: content/alpha_edition/get_started.md
+        - Powering: content/alpha_edition/powering.md
+        - Displays and Touch: content/alpha_edition/touch_and_display.md
+        - 4x OS Support: content/alpha_edition/os.md
+        - Drivers: content/alpha_edition/drivers_and_software.md
+        - Tools Recommended: content/alpha_edition/ide.md
+        - Hardware Inteface Introduction: content/alpha_edition/io_playability.md
+        - Mutiple Internet Connections: content/alpha_edition/connectivity.md
+        - Physical Programming /w Python: content/alpha_edition/python_arduino_bridge.md
+        - Read Sensor Data /w Python: content/alpha_edition/python_read_sensor.md
+        - FAQ: content/alpha_edition/faq.md
+        - Streaming Cable:
+          - Get Started: content/streaming_cable/get_started.md
+          - Setup Server Computer - Win: content/streaming_cable/set_up_windows_host.md
+          - Setup Client Computer RDP - Win: content/streaming_cable/set_up_win_rdp_client.md
+          - Setup Client Computer RDP - Mac: content/streaming_cable/set_up_mac_rdp_client.md
+          - Setup Client Computer RDP - Ubu: content/streaming_cable/set_up_ubu_rdp_client.md
+          - NoMachine - Config Client Computer: content/streaming_cable/set_up_nomachine_client.md
+          - FAQ: content/streaming_cable/faq.md
   - Compute Module:
     - content/mu_edition/index.md
     - LattePanda Mu:

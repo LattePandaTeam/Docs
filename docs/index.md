@@ -1,7 +1,10 @@
 # Documentation
 
+This guide will show you how to use LattePanda products to start up your little drive first. And kick-off your adventure of software plus hardware development.
+
 ## Single Board Computer Overview
 
+### Available Products
 
 | [LattePanda IOTA][10] |
 | ---------------------------------------- |
@@ -20,45 +23,28 @@
 [11]: content/sigma2_edition/getting_started.md
 
 
-| [LattePanda Alpha][2] | [LattePanda 3 Delta][7] |
+| [LattePanda 3 Delta][7] | [LattePanda Sigma][8] |
 | ---------------------------------------- | ---------------------------------------- |
-| ![lattepanda alpha image](assets/images/lattepanda_alpha_photo_900x600.webp) | ![lattepanda 3 delta image](assets/images/LattePanda 3 Delta/DFR0982LP.webp) |
+| ![lattepanda 3 delta image](assets/images/LattePanda 3 Delta/DFR0982LP.webp) | ![lattepanda Sigma image](assets/images/SigmaBoardPhoto.webp) |
 | Model                             | Model |
-| DFR0545: 8GB RAM, No eMMC<br />DFR0546: 8GB RAM, 64GB eMMC<br />DFR0547: 8GB RAM, 64GB eMMC,  Windows 10/11 Pro License<br /> | DFR0981: 8GB RAM, 64GB eMMC<br />DFR0982: 8GB RAM, 64GB eMMC, Windows 10 IoT Enterprise 2021 LTSC License<br /> |
+| DFR0981: 8GB RAM, 64GB eMMC<br />DFR0982: 8GB RAM, 64GB eMMC, Windows 10 IoT Enterprise 2021 LTSC License<br /> | DFR1080: 16GB RAM, No eMMC & SSD, No WiFi<br />DFR1081: 16GB RAM, 500GB NVMe SSD(PCIe4.0 x4), WiFi 6E<br />DFR1090: 32GB RAM, No eMMC & SSD, No WiFi<br />DFR1091: 32GB RAM, 500GB NVMe SSD(PCIe4.0 x4), WiFi 6E<br /> |
 
-[2]: content/alpha_edition/get_started.md
 [7]: content/3rd_delta_edition/get_started.md
-
-
-
-| [LattePanda Sigma][8] |
-| ---------------------------------------- |
-| ![lattepanda Sigma image](assets/images/SigmaBoardPhoto.webp) |
-| Model                             |
-| DFR1080: 16GB RAM, No eMMC & SSD, No WiFi<br />DFR1081: 16GB RAM, 500GB NVMe SSD(PCIe4.0 x4), WiFi 6E<br />DFR1090: 32GB RAM, No eMMC & SSD, No WiFi<br />DFR1091: 32GB RAM, 500GB NVMe SSD(PCIe4.0 x4), WiFi 6E<br /> |
-
 [8]: content/sigma_edition/Getting_Started.md
 
 
 
-| [LattePanda V1(Discontinued)][1] | [LattePanda Delta(Discontinued)][6] |
-| :--------------------------------------- | :--------------------------------------- |
-| ![lattepanda photo](assets/images/lattepanda_photo_900x600.webp) | ![lattepanda delta image](assets/images/lattepanda_alpha_photo_900x600.webp) |
-| Model                                   | Model                                   |
-| DFR0444: 2GB RAM, 32GB eMMC<br />DFR0419: 4GB RAM, 64GB eMMC<br />DFR0418: 2GB RAM, 32GB eMMC,  Windows 10 Home License<br />DFR0470-ENT: 4GB RAM,  64GB eMMC, Windows 10 Enterprise 2016 LTSB License<br /> | DFR0543: 4GB RAM, 32GB eMMC<br />DFR0544: 4GB RAM, 32GB eMMC, Windows 10 Pro License<br /> |
+### Discontinued Products
+
+| [LattePanda V1][1] | [LattePanda Delta][6] | [LattePanda Alpha][2] |
+| :--------------------------------------- | :--------------------------------------- | :--------------------------------------- |
+| ![lattepanda photo](assets/images/lattepanda_photo_900x600.webp) | ![lattepanda delta image](assets/images/lattepanda_alpha_photo_900x600.webp) | ![lattepanda alpha image](assets/images/lattepanda_alpha_photo_900x600.webp) |
+| Model                                   | Model                                   | Model |
+| DFR0444: 2GB RAM, 32GB eMMC<br />DFR0419: 4GB RAM, 64GB eMMC<br />DFR0418: 2GB RAM, 32GB eMMC,  Windows 10 Home License<br />DFR0470-ENT: 4GB RAM,  64GB eMMC, Windows 10 Enterprise 2016 LTSB License<br /> | DFR0543: 4GB RAM, 32GB eMMC<br />DFR0544: 4GB RAM, 32GB eMMC, Windows 10 Pro License<br /> | DFR0545: 8GB RAM, No eMMC<br />DFR0546: 8GB RAM, 64GB eMMC<br />DFR0547: 8GB RAM, 64GB eMMC,  Windows 10/11 Pro License<br /> |
 
 [1]: content/1st_edition/power_on.md
 [6]: content/delta_edition/get_started.md
-
-This guide will show you how to use LattePanda products to start up your little drive first. And kick-off your adventure of software plus hardware development.
-
-
-!!! note
-
-    If you have any problem or idea when reading our docs, feel free to **commit your suggestions** directly on the **[Github Docs Repo][4]** or discuss through the **[FORUM][3]**. We, together with our community members, are always ready to help you and listen to your suggestions!
-
-[3]: https://www.lattepanda.com/forum
-[4]: https://github.com/LattePandaTeam/Docs
+[2]: content/alpha_edition/get_started.md
 
 ## Content Structure
 The documentation for each product generally follows a consistent structure. 
@@ -87,6 +73,9 @@ This documentation is managed by LattePanda, **BUT** supported by the all commun
 
 Making a contribution is as simple as forking this repository, making edits to your fork, and contributing those edits as a pull request. For more information on how to make a pull request, see [Github's documentation](https://help.github.com/articles/using-pull-requests/).
 
+If you have any questions or suggestions while reading the documentation, feel free to share them through the **[GitHub Docs Repo][4]** or discuss them on the **[forum][3]**.
 
-## Ready?  [Go!][5]
-[5]: content/iota_edition/get_started.md
+[3]: https://www.lattepanda.com/forum
+[4]: https://github.com/LattePandaTeam/Docs
+
+**Ready?  Go!**
