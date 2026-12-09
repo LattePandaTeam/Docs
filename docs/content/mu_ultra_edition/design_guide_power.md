@@ -4,15 +4,22 @@ LattePanda Mu Ultra x86 compute module features a wide voltage input design. To 
 
 ## Voltage Requirements
 
-| Parameter              | Min  | Typ       | Max   | Note                                  |
-| :--------------------- | :--- | :-------- | :---- | :------------------------------------ |
-| Recommended Input      | 12V  | 12V / 15V / 20V | 20V   | Preferred operating range             |
-| Absolute Maximum Input | 9V | - | 22.3V | Exceeding limits triggers UVLO or OVP |
-| Voltage Ripple         | -    |         | 200mV | Peak-to-Peak                          |
+| Parameter               | Min  | Typ               | Max   | Note                                                           |
+| :---------------------- | :--- | :---------------- | :---- | :------------------------------------------------------------- |
+| Recommended Input       | 12V  | 12V / 15V / 20V   | 20V   | Preferred operating range                                      |
+| Minimum Operating Input | 9V   | -                 | -     | Lower voltage may cause startup failure or unstable operation |
+| Absolute Maximum Input  | -    | -                 | 22.3V | Exceeding this voltage may permanently damage the module      |
+| Voltage Ripple          | -    |                   | 200mV | Peak-to-Peak                                                   |
 
-!!! warning
+!!! warning "Overvoltage Protection"
+
+    An overvoltage protection (OVP) circuit is strongly recommended on the carrier board. Set the threshold below 22.3V with margin for tolerances and transients, while avoiding false triggering within the recommended 12V–20V range.
+
+!!! warning "Overheating Risk at 9V Input"
 
     At a 9V input, the power MOSFET overheats significantly when the processor operates under full load (PL1 at 30W), making sustained operation in this state unsafe. A minimum power supply of 12V is recommended.
+
+Since the eDP display configuration affects the maximum system input voltage, select the option below that matches your design.
 
 === "Without eDP display"
 
