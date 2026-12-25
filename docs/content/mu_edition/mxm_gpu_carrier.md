@@ -11,7 +11,12 @@ The MXM GPU carrier board acts as a hardware bridge between the LattePanda Mu co
     - 🔥 Fan Voltage: The MXM graphics card cooler features a 12V/5V switchable voltage design. Please select the correct voltage based on the graphics card cooler you are using to avoid insufficient cooling or fan damage.
     - 📜 Compatibility Note: If you intend to use the **LattePanda Mu Ultra** compute module with the MXM GPU Carrier Kit, please carefully review the [Port and Function Compatibility](#port-and-function-compatibility) section.
 
+!!! warning "KIT0206 and LattePanda Mu Ultra"
+
+    The NVIDIA GeForce RTX 3060 in KIT0206 cannot be used normally with the LattePanda Mu Ultra. This is a functional limitation and does not damage the hardware.
+
 ## Get Started
+
 - **KIT0206 (NVIDIA GeForce RTX 3060)**: Please assemble your kit by following the steps outlined in the [installation guide](https://wiki.dfrobot.com/kit0206/docs/24175).  
 - **KIT0207 (Intel Arc A380)**: Please assemble your kit by following the steps outlined in the [installation guide](https://wiki.dfrobot.com/kit0207/docs/24198).
 
@@ -19,7 +24,8 @@ The MXM GPU carrier board acts as a hardware bridge between the LattePanda Mu co
     - Because the RTC loses power, the initial boot may be slow and the system may automatically restart 1-2 times. Please be patient. After the first boot, as long as the RTC remains powered, the boot speed will return to normal.
     -  When assembling a LattePanda Mu Ultra for the first time, the device may power on automatically as soon as the power supply is connected. This is not a malfunction. Simply complete one full power-on and power-off cycle, after which the power button will function normally.
 
-## Board Layout¶
+## Board Layout
+
 ### Top Layout
 ![](../../assets/images/mu_edition/mxm_gpu_carrier_layout_top.webp)
 
@@ -51,6 +57,8 @@ The MXM GPU carrier board acts as a hardware bridge between the LattePanda Mu co
 ### Port and Function Compatibility
 | Port / Function                            | LattePanda Mu (N100/N305) | LattePanda Mu Ultra(226V/256V) |
 | ------------------------------------------ | ------------------------- | ------------------------------ |
+| MXM GPU (NVIDIA GeForce RTX 3060) | 🟢 | ⚫ |
+| MXM GPU (Intel Arc A380) | 🟢 | 🟢 |
 | SIO-UART Header                            | 🟢                       | 🟢                             |
 | Front Panel Header                         | 🟢                       | 🟢                             |
 | USB 2.0 Type-A (upper port)                | 🟢                       | 🔴                             |

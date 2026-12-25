@@ -17,3 +17,7 @@ To help you select and verify the right hardware combination, the compatibility 
 - ⚠️ Pay special attention to combinations marked in 🔴Incompatible. Using this carrier board with the specified compute module is strictly prohibited, as it will cause hardware damage.
 
 - For combinations marked in 🟡Partially Compatible, please refer to the **Compatibility List** section in the respective carrier board tutorial for detailed support information.
+
+!!! note "KIT0206 and LattePanda Mu Ultra"
+
+    The NVIDIA GeForce RTX 3060 in KIT0206 cannot be used normally with the LattePanda Mu Ultra. This is a functional limitation and does not damage the hardware.
